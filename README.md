@@ -8,7 +8,7 @@ Automatic anchor updates are also supported.
 
 This indicator supports multiple alert types: native, sound-only, email, and mobile notifications.
 
-![Anchored VWAP - an example of the average price calculations on an M30 EUR/USD chart](https://github.com/EarnForex/Anchored-VWAP/blob/master/anchored-vwap-eurusd-example.png)
+![Anchored VWAP - an example of the average price calculations on an M30 EUR/USD chart](https://github.com/EarnForex/Anchored-VWAP/blob/main/anchored-vwap-eurusd-example.png)
 
 A detailed description of the indicator is available here:
 https://www.earnforex.com/indicators/Anchored-VWAP/
